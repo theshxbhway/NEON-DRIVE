@@ -1,5 +1,13 @@
+
+# Compiled game files
 build/
 *.exe
 *.dll
 *.o
+
+# VS Code settings
 .vscode/
+
+# Temporary files
+*.log
+*.tmp
